@@ -10,3 +10,7 @@
 sudo chmod +x /usr/lib/cgi-bin/program (changing the mode to excuatable)
 
 then finally on the browser : http://localhost/cgi-bin/random_cgi;
+
+using absolute paths
+The leading / means “start from the site root (http://localhost/)”
+then we shall go inside the folder html(which contains the static html files), or perhaps the folder for cgi programs
