@@ -1,0 +1,12 @@
+1. Write the C++ CGI program(home directory)
+2. Compile the program (run the executable)
+(this should Confirms the program runs and prints HTML.)
+3. Test HTML rendering
+	./program > test.html
+4. Move the executable to the CGI directory
+	sudo mv program /usr/lib/cgi-bin/ (this is because Apache only execs program in the cgi dir.)
+5. Make the program executable
+
+sudo chmod +x /usr/lib/cgi-bin/program (changing the mode to excuatable)
+
+then finally on the browser : http://localhost/cgi-bin/random_cgi;
